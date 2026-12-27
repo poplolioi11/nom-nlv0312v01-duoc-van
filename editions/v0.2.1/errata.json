@@ -1,0 +1,101 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24406088",
+  "base_archive_sha256": "bc0493e19ef08d8a299f79363193387a408c20d204f2978b42777df7ab2578d2",
+  "concept_doi": "10.5281/zenodo.24406047",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f02-l-c02",
+      "json_path": "pages[1].sides[1].columns[1].text",
+      "start": 12,
+      "end": 13,
+      "before": "胷",
+      "after": "胸",
+      "result_unit": "f02-l-c02",
+      "result_json_path": "pages[1].sides[1].columns[1].text",
+      "result_start": 12,
+      "result_end": 13,
+      "candidate": "胸",
+      "decision": "採改",
+      "reason": "「停」下字月形在左，右側見勹內的凶形，取「胸」。",
+      "source_image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0763/large/nlvnpf-0763-002.jpg",
+      "image_sha256": "479a96baaad5707a00ab383124e002080dd8a475f3025718e64b0cc349cf2943",
+      "base_image_sha256": "479a96baaad5707a00ab383124e002080dd8a475f3025718e64b0cc349cf2943",
+      "image_size": [
+        2000,
+        1817
+      ],
+      "bbox": [
+        800,
+        237,
+        910,
+        1694
+      ]
+    },
+    {
+      "id": "E03",
+      "unit": "f02-l-c03",
+      "json_path": "pages[1].sides[1].columns[2].text",
+      "start": 9,
+      "end": 10,
+      "before": "藏",
+      "after": "鹹",
+      "result_unit": "f02-l-c03",
+      "result_json_path": "pages[1].sides[1].columns[2].text",
+      "result_start": 9,
+      "result_end": 10,
+      "candidate": "鹹",
+      "decision": "採改",
+      "reason": "第二個「受」後左旁上卜下框內交叉，右邊見咸形，改讀「鹹」。",
+      "source_image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0763/large/nlvnpf-0763-002.jpg",
+      "image_sha256": "479a96baaad5707a00ab383124e002080dd8a475f3025718e64b0cc349cf2943",
+      "base_image_sha256": "479a96baaad5707a00ab383124e002080dd8a475f3025718e64b0cc349cf2943",
+      "image_size": [
+        2000,
+        1817
+      ],
+      "bbox": [
+        686,
+        237,
+        796,
+        1694
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "id": "E02",
+      "unit": "f02-l-c03",
+      "json_path": "pages[1].sides[1].columns[2].text",
+      "start": 5,
+      "end": 6,
+      "before": "耳",
+      "after": "耳",
+      "result_unit": "f02-l-c03",
+      "result_json_path": "pages[1].sides[1].columns[2].text",
+      "result_start": 5,
+      "result_end": 6,
+      "candidate": "甘",
+      "decision": "待判",
+      "reason": "右豎下端超出底橫，側筆和橫畫連墨，僅憑中間橫畫尚難改讀「甘」。暫存「耳」。",
+      "source_image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0763/large/nlvnpf-0763-002.jpg",
+      "image_sha256": "479a96baaad5707a00ab383124e002080dd8a475f3025718e64b0cc349cf2943",
+      "base_image_sha256": "479a96baaad5707a00ab383124e002080dd8a475f3025718e64b0cc349cf2943",
+      "image_size": [
+        2000,
+        1817
+      ],
+      "bbox": [
+        686,
+        237,
+        796,
+        1694
+      ]
+    }
+  ]
+}
